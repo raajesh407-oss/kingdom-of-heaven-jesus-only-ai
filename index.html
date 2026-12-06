@@ -2,104 +2,122 @@
 <!DOCTYPE html>
 <html lang="te">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KINGDOM OF HEAVEN - JESUS ONLY AI</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f4f7fb;
-      color: #172b46;
-      text-align: center;
-    }
-    header {
-      background: #102c4a;
-      color: white;
-      padding: 35px 15px;
-    }
-    header h1 { font-size: 25px; margin: 5px; }
-    header p { color: #dceafa; }
-    main {
-      max-width: 750px;
-      margin: 25px auto;
-      padding: 15px;
-    }
-    .welcome {
-      background: white;
-      padding: 25px 18px;
-      border-radius: 14px;
-      box-shadow: 0 3px 15px #00000012;
-    }
-    .welcome h2 { color: #174b78; }
-    .services {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-top: 20px;
-    }
-    .service {
-      background: white;
-      padding: 22px 10px;
-      border-radius: 12px;
-      border: 1px solid #dce5ef;
-    }
-    .service h3 { color: #174b78; }
-    .note { color: #64748b; font-size: 14px; }
-    footer {
-      background: #102c4a;
-      color: white;
-      padding: 22px 10px;
-      margin-top: 30px;
-    }
-    @media(max-width: 420px) {
-      .services { grid-template-columns: 1fr; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KINGDOM OF HEAVEN - JESUS ONLY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f5fb;color:#172b46;text-align:center}
+header,footer{background:#102c4a;color:white;padding:28px 15px}
+header h1{font-size:24px}
+main{max-width:750px;margin:25px auto;padding:15px}
+.welcome,.service,.panel{background:white;padding:25px 18px;margin:18px 0;border-radius:16px;box-shadow:0 3px 14px #00000012}
+.service{cursor:pointer;border:1px solid #dce3eb}
+.service h2{color:#174c70}
+.service:active{background:#eaf3ff}
+.panel{display:none;text-align:left}
+textarea,select{width:100%;padding:13px;margin:10px 0;border:1px solid #bbc7d5;border-radius:8px;font-size:16px}
+button{background:#174c70;color:white;border:0;padding:13px 20px;border-radius:8px;font-size:16px;cursor:pointer}
+.back{background:#68798b;margin-top:10px}
+#answer{white-space:pre-wrap;background:#f1f5fb;padding:15px;border-radius:8px;margin-top:15px}
+</style>
 </head>
 <body>
-  <header>
-    <h1>KINGDOM OF HEAVEN</h1>
-    <h2>JESUS ONLY AI</h2>
-    <p>దేవుని వాక్యాన్ని తెలుసుకుందాం • క్రీస్తును అనుసరిద్దాం</p>
-  </header>
 
-  <main>
-    <section class="welcome">
-      <h2>స్వాగతం!</h2>
-      <p>
-        బైబిల్ అధ్యయనం, వాక్య వివరణ,
-        క్రైస్తవ బోధనలు మరియు ప్రసంగాల
-        సిద్ధత కోసం రూపొందించబడుతున్న
-        తెలుగు AI వేదిక.
-      </p>
-      <p class="note">దేవుని వాక్యాన్ని తెలుసుకోవడానికి మన ప్రయాణం ఇక్కడ ప్రారంభం.</p>
-    </section>
+<header>
+<h1>KINGDOM OF HEAVEN – JESUS ONLY</h1>
+<p>తెలుగు బైబిల్ అధ్యయనం మరియు సువార్త సేవ</p>
+</header>
 
-    <section class="services">
-      <div class="service">
-        <h3>📖 బైబిల్ అధ్యయనం</h3>
-        <p>ఆదికాండము నుండి ప్రకటన వరకు.</p>
-      </div>
-      <div class="service">
-        <h3>✝️ వాక్య వివరణ</h3>
-        <p>బైబిల్ వచనాల అర్థం తెలుసుకోండి.</p>
-      </div>
-      <div class="service">
-        <h3>🎙️ ప్రసంగ సిద్ధత</h3>
-        <p>వివిధ అంశాలపై సందేశాలు సిద్ధం చేయండి.</p>
-      </div>
-      <div class="service">
-        <h3>💬 బైబిల్ ప్రశ్నలు</h3>
-        <p>మీ సందేహాలకు సమాధానాలు తెలుసుకోండి.</p>
-      </div>
-    </section>
-  </main>
+<main>
+<section class="welcome">
+<h2>స్వాగతం!</h2>
+<p>బైబిల్ అధ్యయనం, వాక్య వివరణ, క్రైస్తవ బోధనలు మరియు ప్రసంగాల సిద్ధత కోసం రూపొందించబడుతున్న తెలుగు వేదిక.</p>
+<p>దేవుని వాక్యాన్ని తెలుసుకోవడానికి మన ప్రయాణం ఇక్కడ ప్రారంభం.</p>
+</section>
 
-  <footer>
-    <h3>KINGDOM OF HEAVEN – JESUS ONLY</h3>
-    <p>క్రీస్తు ప్రేమను ప్రకటిస్తూ…</p>
-  </footer>
+<div class="service" onclick="openPanel('bible')">
+<h2>📖 బైబిల్ అధ్యయనం</h2>
+<p>ఆదికాండము నుండి ప్రకటన వరకు అధ్యయనం చేయండి.</p>
+</div>
+
+<div class="service" onclick="openPanel('verse')">
+<h2>✝️ వాక్య వివరణ</h2>
+<p>బైబిల్ వచనాల అర్థం తెలుసుకోండి.</p>
+</div>
+
+<div class="service" onclick="openPanel('sermon')">
+<h2>🎙️ ప్రసంగ సిద్ధత</h2>
+<p>వివిధ అంశాలపై సందేశాలు సిద్ధం చేయండి.</p>
+</div>
+
+<div class="service" onclick="openPanel('questions')">
+<h2>💬 బైబిల్ ప్రశ్నలు</h2>
+<p>మీ సందేహాలను ఇక్కడ నమోదు చేయండి.</p>
+</div>
+
+<section id="bible" class="panel">
+<h2>📖 బైబిల్ అధ్యయనం</h2>
+<p>మీరు అధ్యయనం చేయాలనుకుంటున్న పుస్తకం మరియు అధ్యాయాన్ని నమోదు చేయండి.</p>
+<input id="book" placeholder="ఉదా: యోహాను">
+<input id="chapter" placeholder="అధ్యాయం సంఖ్య">
+<button onclick="showRequest('బైబిల్ అధ్యయనం: '+document.getElementById('book').value+' అధ్యాయం '+document.getElementById('chapter').value)">సిద్ధం చేయండి</button>
+</section>
+
+<section id="verse" class="panel">
+<h2>✝️ వాక్య వివరణ</h2>
+<textarea id="verseText" placeholder="బైబిల్ వచనాన్ని ఇక్కడ నమోదు చేయండి"></textarea>
+<button onclick="showRequest('ఈ బైబిల్ వచనాన్ని వివరించండి: '+document.getElementById('verseText').value)">వివరణ కోరండి</button>
+</section>
+
+<section id="sermon" class="panel">
+<h2>🎙️ ప్రసంగ సిద్ధత</h2>
+<input id="topic" placeholder="ప్రసంగ అంశం">
+<select id="duration">
+<option>5 నిమిషాలు</option>
+<option>10 నిమిషాలు</option>
+<option>15 నిమిషాలు</option>
+<option>30 నిమిషాలు</option>
+</select>
+<button onclick="showRequest('ఈ అంశంపై '+document.getElementById('duration').value+' ప్రసంగం సిద్ధం చేయండి: '+document.getElementById('topic').value)">ప్రసంగం సిద్ధం చేయండి</button>
+</section>
+
+<section id="questions" class="panel">
+<h2>💬 బైబిల్ ప్రశ్నలు</h2>
+<textarea id="question" placeholder="మీ బైబిల్ సందేహాన్ని ఇక్కడ రాయండి"></textarea>
+<button onclick="showRequest('నా బైబిల్ ప్రశ్న: '+document.getElementById('question').value)">ప్రశ్న పంపండి</button>
+</section>
+
+<div id="answer" style="display:none"></div>
+<button class="back" onclick="closePanels()">ముఖ్య పేజీకి తిరిగి వెళ్ళండి</button>
+</main>
+
+<footer>
+<h2>KINGDOM OF HEAVEN – JESUS ONLY</h2>
+<p>క్రీస్తు ప్రేమను ప్రకటిస్తూ...</p>
+</footer>
+
+<script>
+function openPanel(id){
+closePanels();
+document.querySelector('.welcome').style.display='none';
+document.querySelectorAll('.service').forEach(x=>x.style.display='none');
+document.getElementById(id).style.display='block';
+document.getElementById('answer').style.display='none';
+}
+function closePanels(){
+document.querySelector('.welcome').style.display='block';
+document.querySelectorAll('.service').forEach(x=>x.style.display='block');
+document.querySelectorAll('.panel').forEach(x=>x.style.display='none');
+document.getElementById('answer').style.display='none';
+}
+function showRequest(message){
+document.getElementById('answer').style.display='block';
+document.getElementById('answer').innerText=
+'మీ అభ్యర్థన సిద్ధంగా ఉంది:\n\n'+message+
+'\n\nఇది ప్రస్తుతం నమూనా వెబ్‌సైట్ మాత్రమే. AI సమాధానాలు పొందడానికి తరువాత AI సేవను అనుసంధానం చేయాలి.';
+}
+</script>
 </body>
 </html>
+
